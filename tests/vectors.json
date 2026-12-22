@@ -1,0 +1,33 @@
+[
+  { "text": "https://example.com/a?b=1", "kind": "url", "summary": "example.com", "openUrl": "https://example.com/a?b=1", "warning": false, "fields": { "Địa chỉ": "https://example.com/a?b=1" } },
+  { "text": "HTTP://EXAMPLE.COM/ABC", "kind": "url", "summary": "example.com", "openUrl": "HTTP://EXAMPLE.COM/ABC", "warning": false },
+  { "text": "www.example.vn/trang", "kind": "url", "summary": "www.example.vn", "openUrl": "https://www.example.vn/trang", "warning": false },
+  { "text": "https://vietcombank.com.vn@evil.example/login", "kind": "url", "summary": "evil.example", "warning": true },
+  { "text": "https://аpple.com/", "kind": "url", "summary": "xn--pple-43d.com", "warning": true },
+  { "text": "http://192.168.1.10/setup", "kind": "url", "summary": "192.168.1.10", "warning": true },
+  { "text": "javascript:alert(1)", "kind": "text", "openUrl": null },
+  { "text": "file:///C:/Windows/System32/calc.exe", "kind": "text", "openUrl": null },
+  { "text": "https://example.com có thêm chữ", "kind": "text", "openUrl": null },
+
+  { "text": "WIFI:T:WPA;S:Quán Cà Phê;P:mat\\;khau\\\\1;;", "kind": "wifi", "summary": "Wi-Fi: Quán Cà Phê", "fields": { "Tên mạng": "Quán Cà Phê", "Mật khẩu": "mat;khau\\1", "Bảo mật": "WPA" } },
+  { "text": "WIFI:S:Free;T:nopass;H:true;;", "kind": "wifi", "summary": "Wi-Fi: Free", "fields": { "Tên mạng": "Free", "Bảo mật": "Không mật khẩu", "Mạng ẩn": "Có" } },
+
+  { "text": "00020101021238570010A00000072701270006970403011300110123456780208QRIBFTTA530370454061800005802VN62340107NPS68690819thanh toan don hang63042E2E", "kind": "vietqr", "summary": "Sacombank · 0011012345678", "warning": false, "fields": { "Ngân hàng": "Sacombank", "Số tài khoản": "0011012345678", "Số tiền": "180.000 đ", "Nội dung": "thanh toan don hang", "Số hoá đơn": "NPS6869" } },
+  { "text": "00020101021238570010A00000072701270006970403011300110123456790208QRIBFTTA530370454061800005802VN62340107NPS68690819thanh toan don hang63042E2E", "kind": "vietqr", "summary": "Sacombank · 0011012345679", "warning": true },
+
+  { "text": "001099000001||Nguyễn Văn A|02011999|Nam|Số 1, Phường B, Hà Nội|15062021", "kind": "cccd", "summary": "Căn cước công dân", "fields": { "Số căn cước": "001099000001", "Họ tên": "Nguyễn Văn A", "Ngày sinh": "02/01/1999", "Giới tính": "Nam", "Địa chỉ": "Số 1, Phường B, Hà Nội", "Ngày cấp": "15/06/2021" } },
+
+  { "text": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Tran;Binh;;;\r\nTITLE:Kỹ sư\r\nORG:Công ty X;Phòng Y\r\nitem1.TEL;TYPE=CELL:+84900000000\r\nEMAIL:binh@example.com\r\nADR;TYPE=WORK:;;1 Lê Lợi;Huế;;;Việt Nam\r\nEND:VCARD", "kind": "contact", "summary": "Danh thiếp: Binh Tran", "fields": { "Họ tên": "Binh Tran", "Chức danh": "Kỹ sư", "Tổ chức": "Công ty X, Phòng Y", "Điện thoại": "+84900000000", "Email": "binh@example.com", "Địa chỉ": "1 Lê Lợi, Huế, Việt Nam" } },
+  { "text": "MECARD:N:Tran,Binh;TEL:0900000000;EMAIL:b@example.com;;", "kind": "contact", "summary": "Danh thiếp: Binh Tran", "fields": { "Họ tên": "Binh Tran", "Điện thoại": "0900000000", "Email": "b@example.com" } },
+
+  { "text": "mailto:a@example.com?subject=Xin%20ch%C3%A0o&body=Hi", "kind": "email", "summary": "Email: a@example.com", "openUrl": "mailto:a@example.com?subject=Xin%20ch%C3%A0o&body=Hi", "fields": { "Người nhận": "a@example.com", "Tiêu đề": "Xin chào", "Nội dung": "Hi" } },
+  { "text": "MATMSG:TO:a@example.com;SUB:S;BODY:B;;", "kind": "email", "summary": "Email: a@example.com", "openUrl": "mailto:a@example.com?subject=S&body=B" },
+  { "text": "SMSTO:8099:DK GOI: 1", "kind": "sms", "summary": "SMS: 8099", "fields": { "Số nhận": "8099", "Nội dung": "DK GOI: 1" } },
+  { "text": "tel:+84900000000", "kind": "phone", "summary": "Gọi: +84900000000", "openUrl": null },
+  { "text": "geo:21.0285,105.8542?z=15", "kind": "geo", "summary": "Vị trí: 21.0285,105.8542", "openUrl": "https://www.google.com/maps/search/?api=1&query=21.0285,105.8542" },
+  { "text": "BEGIN:VEVENT\nSUMMARY:Họp nhóm\nDTSTART:20270105T090000Z\nDTEND;VALUE=DATE:20270106\nLOCATION:Phòng 1\\, tầng 2\nEND:VEVENT", "kind": "event", "summary": "Sự kiện: Họp nhóm", "fields": { "Sự kiện": "Họp nhóm", "Bắt đầu": "05/01/2027 09:00 (giờ UTC)", "Kết thúc": "06/01/2027", "Địa điểm": "Phòng 1, tầng 2" } },
+  { "text": "otpauth://totp/Dich%20vu:a@example.com?secret=JBSWY3DP&issuer=Dich%20vu", "kind": "otp", "summary": "Mã xác thực 2 lớp", "openUrl": null, "fields": { "Tài khoản": "Dich vu:a@example.com", "Dịch vụ": "Dich vu", "Khoá bí mật": "JBSWY3DP" } },
+
+  { "text": "8938505970028", "product": true, "kind": "product", "summary": "8938505970028", "fields": { "Mã số": "8938505970028", "Nơi đăng ký mã": "Việt Nam" } },
+  { "text": "Một đoạn văn bản khá dài\nđể xem nhãn có được rút gọn hay không", "kind": "text", "summary": "Một đoạn văn bản khá dài để xem nhãn có…" }
+]
